@@ -7,6 +7,7 @@ guessing**.
 - **Time:** 2–3 hours.
 - **Stack:** any framework, any LLM. ADK / LangGraph / CrewAI / raw — your call.
 - **Full brief:** [ASSIGNMENT.md](ASSIGNMENT.md)
+- ### Architecture Diagram: [FlowDiagram.md](FlowDiagram.md)
 - **How you're scored:** [EVALUATION.md](EVALUATION.md)
 
 ## Quick start
